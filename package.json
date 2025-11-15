@@ -1,0 +1,19 @@
+{
+    "name": "software-design-dry",
+    "version": "1.0.0",
+    "description": "A project demonstrating the DRY (Don't Repeat Yourself) principle in software design.",
+    "main": "index.js",
+    "scripts": {
+        "without-dry": "node js/without-dry/index.js",
+        "with-dry": "node js/with-dry/index.js"
+    },
+    "keywords": [
+        "dry",
+        "dont-repeat-yourself",
+        "clean-code",
+        "node",
+        "javascript"
+    ],
+    "author": "Leonardo Geranio",
+    "license": "MIT"
+}
